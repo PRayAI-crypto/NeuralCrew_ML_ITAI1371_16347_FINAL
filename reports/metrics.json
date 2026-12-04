@@ -1,0 +1,172 @@
+{
+  "status": "Dataset approved 2026-09-27; final team review and contribution entries pending",
+  "source_url": "https://www.kaggle.com/datasets/blastchar/telco-customer-churn",
+  "source_rows": 7043,
+  "source_columns": 21,
+  "source_schema": [
+    "customerID",
+    "gender",
+    "SeniorCitizen",
+    "Partner",
+    "Dependents",
+    "tenure",
+    "PhoneService",
+    "MultipleLines",
+    "InternetService",
+    "OnlineSecurity",
+    "OnlineBackup",
+    "DeviceProtection",
+    "TechSupport",
+    "StreamingTV",
+    "StreamingMovies",
+    "Contract",
+    "PaperlessBilling",
+    "PaymentMethod",
+    "MonthlyCharges",
+    "TotalCharges",
+    "Churn"
+  ],
+  "seed": 42,
+  "split": {
+    "train": 4930,
+    "holdout": 2113,
+    "requested_train_fraction": 0.7,
+    "requested_test_fraction": 0.3,
+    "stratified_on": "Churn",
+    "algorithm": "NumPy random generator; largest-remainder class allocation",
+    "customer_ids_disjoint": true
+  },
+  "training_exact_duplicate_records": 0,
+  "training_repeated_profiles_excluding_id": 11,
+  "training_raw_blank_counts": {
+    "customerID": 0,
+    "gender": 0,
+    "SeniorCitizen": 0,
+    "Partner": 0,
+    "Dependents": 0,
+    "tenure": 0,
+    "PhoneService": 0,
+    "MultipleLines": 0,
+    "InternetService": 0,
+    "OnlineSecurity": 0,
+    "OnlineBackup": 0,
+    "DeviceProtection": 0,
+    "TechSupport": 0,
+    "StreamingTV": 0,
+    "StreamingMovies": 0,
+    "Contract": 0,
+    "PaperlessBilling": 0,
+    "PaymentMethod": 0,
+    "MonthlyCharges": 0,
+    "TotalCharges": 8,
+    "Churn": 0
+  },
+  "training_numeric_missing_before_imputation": {
+    "tenure": 0,
+    "MonthlyCharges": 0,
+    "TotalCharges": 8
+  },
+  "training_unparseable_nonblank_numeric_counts": {
+    "tenure": 0,
+    "MonthlyCharges": 0,
+    "TotalCharges": 0
+  },
+  "training_negative_numeric_counts": {
+    "tenure": 0,
+    "MonthlyCharges": 0,
+    "TotalCharges": 0
+  },
+  "training_categorical_blank_counts": {
+    "gender": 0,
+    "Partner": 0,
+    "Dependents": 0,
+    "PhoneService": 0,
+    "MultipleLines": 0,
+    "InternetService": 0,
+    "OnlineSecurity": 0,
+    "OnlineBackup": 0,
+    "DeviceProtection": 0,
+    "TechSupport": 0,
+    "StreamingTV": 0,
+    "StreamingMovies": 0,
+    "Contract": 0,
+    "PaperlessBilling": 0,
+    "PaymentMethod": 0
+  },
+  "imputation_medians": {
+    "tenure": 29.0,
+    "MonthlyCharges": 70.3,
+    "TotalCharges": 1415.275
+  },
+  "training_class_counts_before": {
+    "0": 3622,
+    "1": 1308
+  },
+  "training_class_counts_after": {
+    "0": 3622,
+    "1": 3622
+  },
+  "training_churn_rate": 0.2653144016227181,
+  "balanced_training_rows": 7244,
+  "added_oversampled_rows": 2314,
+  "input_predictor_count": 23,
+  "encoded_predictor_count": 49,
+  "one_hot_column_count": 41,
+  "total_charges_transform": "square_root_then_standard_scaling",
+  "total_charges_skew_before_on_imputed_rows": 0.9541926411300614,
+  "total_charges_skew_after": 0.3055635890665546,
+  "total_charges_absolute_skew_decreased": true,
+  "contract_churn_training": [
+    {
+      "Contract": "Month-to-month",
+      "customers": 2708,
+      "churn_rate": 0.42688330871491875
+    },
+    {
+      "Contract": "One year",
+      "customers": 1013,
+      "churn_rate": 0.1194471865745311
+    },
+    {
+      "Contract": "Two year",
+      "customers": 1209,
+      "churn_rate": 0.02564102564102564
+    }
+  ],
+  "output_shapes": {
+    "train_clean": [
+      4930,
+      25
+    ],
+    "train_model_ready": [
+      4930,
+      51
+    ],
+    "train_balanced": [
+      7244,
+      51
+    ]
+  },
+  "integrity": {
+    "source_sha256_before": "88be4b93fbe0cc83421af1c503794c97c342eca914c1576db7c276e61d61358a",
+    "source_sha256_after": "88be4b93fbe0cc83421af1c503794c97c342eca914c1576db7c276e61d61358a",
+    "train_raw_sha256_before": "f7041adc0be976ce3d92a066e3fbf1e3fd78f4c9ce34be69c569a9a20e2ab2e3",
+    "train_raw_sha256_after": "f7041adc0be976ce3d92a066e3fbf1e3fd78f4c9ce34be69c569a9a20e2ab2e3",
+    "holdout_sha256_before": "1e68f327283a4625eb3f3c16a6f4087e515a8a0b552bf1d40c3a0bd8bf80fe09",
+    "holdout_sha256_after": "1e68f327283a4625eb3f3c16a6f4087e515a8a0b552bf1d40c3a0bd8bf80fe09",
+    "original_source_unchanged": true,
+    "raw_training_unchanged": true,
+    "holdout_unchanged": true,
+    "holdout_eda_performed": false,
+    "holdout_preprocessed": false,
+    "holdout_evaluated": false
+  },
+  "software_versions": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.8"
+  },
+  "model_training_performed": false,
+  "checks_passed": true
+}

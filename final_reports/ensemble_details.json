@@ -1,0 +1,14 @@
+{
+  "top_three": [
+    "Logistic Regression",
+    "K-Nearest Neighbors",
+    "Gradient Boosting"
+  ],
+  "posterior_weights": {
+    "Logistic Regression": 0.8970368637547586,
+    "K-Nearest Neighbors": 2.1434919113439274e-20,
+    "Gradient Boosting": 0.10296313624522255
+  },
+  "selection_metric": "validation F1",
+  "prior": "equal"
+}
